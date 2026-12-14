@@ -47,4 +47,7 @@ The application uses a simple data model with meaningful identifiers:
    - Name
    - Grade level
 
-All data is stored in memory, which means data will be reset when the server restarts.
+Activity and participant data is stored in `src/activities.db` using SQLite.
+The database is created automatically when the API starts, and the existing
+seed activities are inserted when they are not already present. Registrations
+survive server restarts.
